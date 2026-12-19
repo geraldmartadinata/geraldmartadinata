@@ -1,23 +1,15 @@
-[![Gerald Martadinata. Software, interaction and applied AI. Open my portfolio.](assets/cover.svg)](https://www.martadinata.dev/)
+<p><a href="https://www.martadinata.dev/"><img src="assets/cover.svg" alt="Gerald Martadinata. Full-stack developer studying computer science at BINUS University, interested in software engineering and AI. Open my portfolio." width="100%"></a></p>
 
-# Gerald Martadinata
+<p><a href="https://www.linkedin.com/in/geraldmartadinata/"><img src="assets/profile.svg" alt="Personal interests: I build web software and study economics, stocks and crypto. I take part in coding contests and practice on LeetCode. Read my LinkedIn profile." width="100%"></a></p>
 
-I study computer science at BINUS University. I build web interfaces and tools that help people see the numbers behind a decision.
+<p><a href="https://github.com/geraldmartadinata?tab=repositories"><img src="assets/in-numbers.svg" alt="GitHub snapshot, 19 December 2026: 378 contributions in 2026 and 15 public repositories. Monthly contributions from January through December: 0, 0, 62, 24, 18, 2, 80, 100, 36, 14, 28 and 14, with December partial. Browse public repositories." width="100%"></a></p>
 
-[Portfolio](https://www.martadinata.dev/) · [LinkedIn](https://www.linkedin.com/in/geraldmartadinata/) · [Public repositories](https://github.com/geraldmartadinata?tab=repositories)
+<p><a href="https://axiom-gen.vercel.app/"><img src="assets/axiom.svg" alt="Axiom, a purchase what-if calculator. Change the down payment, interest rate or term to compare installments with total ownership cost. Try Axiom." width="100%"></a></p>
 
-## Selected work
+<p><a href="https://github.com/geraldmartadinata/antive"><img src="assets/antive.svg" alt="Antive, a team project about impulse buying. My part: Indonesian-language intent classification and retrieval of sources for follow-up questions. Explore the public repository." width="100%"></a></p>
 
-### [Axiom](https://github.com/geraldmartadinata/axiom) · The cost behind the monthly payment
+<p><a href="https://reverse-engineer-lusion.vercel.app/"><img src="assets/motion.svg" alt="Motion study, my independent frontend study of Lusion. I explore typography, scroll timing and the transition between the landing screen and project grid. Not commissioned by Lusion. Open the study." width="100%"></a></p>
 
-The same purchase can cost much more or less depending on how you pay. Axiom lets you change the down payment, term or interest rate and watch the installments and total ownership cost change together. The [calculation engine](https://github.com/geraldmartadinata/axiom/blob/main/src/utils/calculations.js) runs separately from the text parser.
+<p><a href="https://www.linkedin.com/in/geraldmartadinata/"><img src="assets/campus.svg" alt="My campus path: Computer Science undergraduate at BINUS University, 2025–2029. February 2026: web development activist, HIMTI BINUS University. March: HISHOT sponsorship staff. June: Root Team, Web Development division. View experience on LinkedIn." width="100%"></a></p>
 
-[Try Axiom](https://axiom-gen.vercel.app/)
-
-### [Antive](https://github.com/geraldmartadinata/antive) · Before checkout
-
-A team project about impulse buying. My focus is the Indonesian-language ML and retrieval: telling “I want to buy this” from “I already paid,” and finding a relevant source for the follow-up. A missing detail should lead to a question, not a guessed number.
-
-### [Interaction study](https://reverse-engineer-lusion.vercel.app/) · Motion for the web
-
-An independent frontend study of [Lusion](https://lusion.co/). I use the transition from the landing screen to the project grid to study how typography, scroll timing and movement guide the eye. This is my implementation study, not work commissioned by Lusion.
+<p><a href="https://www.linkedin.com/in/geraldmartadinata/"><img src="assets/connect.svg" alt="Open to collaborations, freelance projects and technology internships. Connect with Gerald Martadinata on LinkedIn." width="100%"></a></p>
