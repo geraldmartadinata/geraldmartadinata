@@ -1,5 +1,6 @@
 """Update the image-only GitHub profile README with public search stats."""
 import json
+import os
 import re
 from datetime import datetime
 from html import escape
@@ -19,6 +20,9 @@ def request_json(path):
         "User-Agent": "geraldmartadinata-profile-stats",
         "X-GitHub-Api-Version": "2022-11-28",
     })
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
     with urlopen(request, timeout=30) as response:
         return json.load(response)
 
@@ -54,7 +58,7 @@ def render(count, repos, checked):
     return svg, alt
 
 def main():
-    # Anonymous requests keep this public card strictly public. No PAT needed.
+    # is:public keeps this public card strictly public, even with Actions auth.
     query = urlencode({"q": f"author:{USER} is:public", "per_page": 1})
     search = request_json("/search/commits?" + query)
     if search.get("incomplete_results") is not False:
