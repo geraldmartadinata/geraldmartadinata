@@ -2,7 +2,7 @@
 
 <p><a href="https://www.linkedin.com/in/geraldmartadinata/"><img src="assets/profile.svg" alt="Personal interests: I build web software and study economics, stocks and crypto. I take part in coding contests and practice on LeetCode. Read my LinkedIn profile." width="100%"></a></p>
 
-<p><a href="https://github.com/geraldmartadinata?tab=repositories"><img src="assets/in-numbers.svg" alt="GitHub snapshot, 22 Dec 2026 (WIB): 224 public commits indexed on default branches and 15 public repositories. Not a contribution-calendar total." width="100%"></a></p>
+<p><a href="https://github.com/geraldmartadinata?tab=repositories"><img src="assets/in-numbers.svg" alt="GitHub snapshot, 23 Dec 2026 (WIB): 224 public commits indexed on default branches and 15 public repositories. Not a contribution-calendar total." width="100%"></a></p>
 
 <p><a href="https://axiom-gen.vercel.app/"><img src="assets/axiom.svg" alt="Axiom, a purchase what-if calculator. Change the down payment, interest rate or term to compare installments with total ownership cost. Try Axiom." width="100%"></a></p>
 
